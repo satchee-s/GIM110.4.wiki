@@ -1,7 +1,7 @@
 Welcome to the game design document for Untitled Survival Horror Game - Name TBD.
 | Table of Contents |
 | ----------------- |
-| Concept |
+| [Concept](concept) |
 | Genre |
 | Story |
 | Gameplay |
