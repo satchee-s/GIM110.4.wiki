@@ -1,0 +1,1 @@
+Name TBD is a survival horror game where you hunt the monsters. You are trapped in an abandoned city where your main objective is to get rid of all the monsters in the area before they escape.
