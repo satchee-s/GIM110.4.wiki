@@ -1,0 +1,8 @@
+Name TBD is a survival horror game with elements of a first-person RPG. Name TBD relies heavily on the theme of trope inversion, where common elements of the survival horror genre are inverted in order to help distinguish the game. Some of these elements are:
+* Inversion of resource management - most survival horror games only allow the player to hold a limited inventory, and collecting resources and managing your inventory is often a major part of the game. You start playing this game with a fully stocked inventory, and ammunition does not need to be collected in order for your weapons to function.
+* There is a time limit, as you have to deal with the monsters before the barrier breaks down. You will have multiple opportunities throughout the game to increase or decrease the time you have left depending on how you play the game.
+
+Despite the many differences from traditional survival horror games, I believe that there are enough factors in the game for it to be classified as a survival horror game in the first place. 
+* You are still actively hunted by monsters, both directly and indirectly. It will be difficult to kill monsters you aren't prepared to encounter.
+* The visual aesthetics of the game will lean heavily into making the atmosphere as eerie as possible
+* Combat in most survival horror games is not always an option. Even though this game allows you to fight using RPG mechanics, your weapons won't work against all monsters indiscriminately and most of your enemies will require some form of strategy in order to be defeated
