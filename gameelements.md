@@ -8,4 +8,5 @@ An overview of each of the main elements of the game.
 | [Weapons](weapons) |
 | [Armour](armour) |
 | [Other Inventory](inventory) |
+| [In-game resources](resources) |
 
