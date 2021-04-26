@@ -1,0 +1,1 @@
+This game is a first-person RPG, with elements of a stealth game.
