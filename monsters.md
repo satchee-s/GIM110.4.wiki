@@ -11,8 +11,8 @@ This is a table of basic stats for each monster.
 | Monster| Base HP | Debuffs inflicted | % of debuff hitting | Damage/Hit |
 | ------ | ------- | ----------------- | ------------------- | ---------- |
 | The Vanisher | 130 | None | None | 35 |
-| The Twins | 75 (each) | Slowness | 30% | 25 |
+| The Twins | 75 (each) | Slowness | 30% | 20 |
 | The Chicken | 140 | Poison | 12% | 40 |
 | Puffball | 5 | None | None | +17 |
-| Inky | 90 | Paranoia | 25% | 20 |
+| Inky | 90 | Paranoia | 25% | 25 |
 
