@@ -7,7 +7,6 @@ An overview of each of the main elements of the game.
 | [Barrier](barrier) |
 | [Monsters](monsters) |
 | [Weapons](weapons) |
-| [Armour](armour) |
+| [Codex](codex) |
 | [Other Inventory](inventory) |
-| [In-game resources](resources) |
 
