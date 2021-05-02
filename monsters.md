@@ -8,8 +8,8 @@ There are 6 monsters present in the game. Below is a list of all the monsters an
 Something about interacting with the monsters more and filling up the codex.
 
 This is a table of basic stats for each monster.
-| Monster| Base HP | Debuffs inflicted | % of debuff hitting | Damage/Hit |
-| ------ | ------- | ----------------- | ------------------- | ---------- |
+| Monster| Base HP | [Debuffs](https://github.com/satchee-s/GIM110.4/wiki/debuff) inflicted | % of debuff hitting | Damage/Hit | Bait Effectiveness |
+| ------ | ------- | ----------------- | ------------------- | ---------- | ---------- |
 | The Vanisher | 130 | None | None | 35 |
 | The Twins | 75 (each) | Slowness | 30% | 20 |
 | The Chicken | 140 | Poison | 12% | 40 |
