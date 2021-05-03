@@ -7,3 +7,13 @@ This game is in essence a horror game, so I hope to be able to instil the feelin
 The [puffball](https://github.com/satchee-s/GIM110.4/wiki/monsters) monster is the only monster that will not follow the general aesthetic of the game, as I wish to promote a feeling of hesitance in the player at the idea of killing it because it is the only non-lethal enemy in the game. I have loosely based the idea of puffballs on puffles from Club Penguin.
 
 ![A puffle](https://github.com/satchee-s/GIM110.4/blob/3f46f996fb09335ffb1f2d0293198d8722bc023e/puffle.png)
+
+Monster References:
+
+[Monster 1](https://www.pinterest.com/pin/320459329735861467/)
+
+[Monster 2](https://www.pinclipart.com/pindetail/bxxmRR_list-of-puffles-club-penguin-old-puffle-clipart/)
+
+[Monster 3](https://natureisanythingbutsimple.wordpress.com/2014/01/14/monster-snake/)
+
+[Puffle](https://www.pinclipart.com/pindetail/bxxmRR_list-of-puffles-club-penguin-old-puffle-clipart/)
