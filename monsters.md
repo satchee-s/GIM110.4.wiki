@@ -8,11 +8,11 @@ There are 5 monster types present in the game. Below is a list of all the monste
 A random number of each monster type is generated during every game, where the total number of monsters lies between 36 and 42.
 
 This is a table of basic stats for each type of monster.
-| Monster| Base HP | [Debuffs](https://github.com/satchee-s/GIM110.4/wiki/debuff) inflicted | % of debuff hitting | Damage/Hit | Bait Effectiveness |
+| Monster| Base HP | [Debuffs](https://github.com/satchee-s/GIM110.4/wiki/debuff) inflicted | % of debuff hitting | Damage/Hit | [Bait](https://github.com/satchee-s/GIM110.4/wiki/inventory#monster-bait) Effectiveness |
 | ------ | ------- | ----------------- | ------------------- | ---------- | ---------- |
-| The Vanisher | 350 | None | None | 35 |
-| The Twins | 180 (each) | Slowness | 30% | 20 |
-| The Chicken | 400 | Poison | 45% | 40 |
-| Puffball | 25 | None | None | +17 |
-| Inky | 330 | Paranoia | 25% | 25 |
+| The Vanisher | 350 | None | None | 35 | +20% |
+| The Twins | 180 (each) | Slowness | 30% | 20 | +15% |
+| The Chicken | 400 | Poison | 45% | 40 | Standard |
+| Puffball | 25 | None | None | +17 | -40% |
+| Inky | 330 | Paranoia | 25% | 25 | Standard |
 
