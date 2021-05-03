@@ -1,1 +1,1 @@
-This game is a first-person RPG, with elements of a stealth game.
+This game is a first-person RPG, with elements of a survival horror game. It relies heavily on shooter mechanics in order to be played but also incorporates some features of survival games such as resource management.
