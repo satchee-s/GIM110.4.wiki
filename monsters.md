@@ -5,7 +5,7 @@ There are 5 monster types present in the game. Below is a list of all the monste
 * Puffball: A highly elusive monster that can only be found in the lower levels of the mines. Every time it attacks the player, it restores 17 HP of health. This is the only monster type that does not pursue the player or try to hunt them.
 * Inky: Resides in the mines and only hunts the player at night. It can regenerate in the dark and regains 4 HP of health every 15 seconds.
 
-A random number of each monster type is generated during every game, where the total number of monsters lies between 36 and 42.
+A random number of each monster type is generated during every game, where the total number of monsters lies between 30 and 40.
 
 This is a table of basic stats for each type of monster.
 | Monster| Base HP | [Debuffs](https://github.com/satchee-s/GIM110.4/wiki/debuff) inflicted | % of debuff hitting | Damage/Hit | [Bait](https://github.com/satchee-s/GIM110.4/wiki/inventory#monster-bait) Effectiveness |
